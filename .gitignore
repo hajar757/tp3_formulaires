@@ -26,3 +26,6 @@
 /vendor/
 .env
 /var/
+/vendor/
+.env
+/var/
