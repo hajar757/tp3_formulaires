@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Cart - TP3{% endblock %}
+
+{% block body %}
+<div class="container my-5">
+    <div class="alert alert-success">
+        <h4 class="alert-heading">Produit ajouté au panier !</h4>
+        <p>
+            <strong>Premium Wireless Headphones</strong> ajouté avec succès.
+        </p>
+        <p>
+            Quantité : {{ quantity }}<br>
+            Couleur : 
+            {% if color == 'black' %}Matte Black
+            {% elseif color == 'white' %}Pearl White
+            {% elseif color == 'silver' %}Silver
+            {% endif %}
+        </p>
+        <hr>
+        <a href="{{ path('app_product') }}" class="btn btn-primary">
+            ← Retour au produit
+        </a>
+    </div>
+</div>
+{% endblock %}
